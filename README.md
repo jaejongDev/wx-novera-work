@@ -15,7 +15,7 @@ v0.4.3 기준. 궁금한 점은 Teams **노베라 워크** 채널에 남겨 주�
 
 ## 1. 파일 받기
 
-배포 저장소 [wx-novera-work의 Releases](https://github.com/jaejongDev/wx-novera-work/releases/latest)에서 최신 버전을 받습니다. GitHub 계정 없이 받을 수 있습니다. 열리지 않으면 Teams **노베라 워크** 채널의 **파일**에서 같은 파일을 받으세요.
+배포 저장소 [wx-novera-work의 Releases](https://github.com/jaejongDev/wx-novera-work/releases/latest)에서 최신 버전을 받습니다. GitHub 계정 없이 받을 수 있습니다. 회사 Teams는 설치 파일 형식(DMG, APK)을 막아 Teams **노베라 워크** 채널에는 설치 안내 문서와 링크만 있습니다. 받기가 안 되면 그 채널에 남겨 주세요.
 
 | 받을 것 | 파일 |
 |---|---|
